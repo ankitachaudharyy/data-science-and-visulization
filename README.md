@@ -1,1 +1,1 @@
-# data-science-and-visulization
+# Data-Science-And-Visualization
